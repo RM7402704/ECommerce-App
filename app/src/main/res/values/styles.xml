@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Chip style for search screen (explicit padding attributes to avoid lint errors) -->
+    <style name="ChipStyle">
+        <!-- layout -->
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+
+        <!-- background uses ripple wrapper for press effect -->
+        <item name="android:background">@drawable/bg_chip_ripple</item>
+
+        <!-- explicit directional paddings (safe & compatible) -->
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+
+        <!-- text -->
+        <item name="android:textColor">#3F51B5</item>
+        <item name="android:textSize">14sp</item>
+
+        <!-- spacing -->
+        <item name="android:layout_marginEnd">8dp</item>
+
+        <!-- make text vertically centered (helps single-line chips) -->
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+</resources>

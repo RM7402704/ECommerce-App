@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#E5E7EB"
+        android:pathData="M0,0h120v120H0z" />
+
+    <!-- Mountain-like placeholder image -->
+    <path
+        android:fillColor="#9CA3AF"
+        android:pathData="M20,100 L45,70 L60,90 L80,65 L100,100 H20 Z" />
+
+    <!-- Optional: Add a small circle for "photo" feel -->
+    <path
+        android:fillColor="#D1D5DB"
+        android:pathData="M60,45 a15,15 0 1,0 0.1,0 Z" />
+
+</vector>

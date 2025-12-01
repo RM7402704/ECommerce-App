@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Gold Radial Gradient Circle (without aapt:attr) -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#FFC107" />
+
+    <!-- Inner Shine Circle -->
+    <path
+        android:pathData="M50,50m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:fillColor="#FFFF8D"
+        android:alpha="0.7" />
+
+    <!-- Outer Ring Highlight (simulates radial shine) -->
+    <path
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8" />
+
+    <!-- Rupee ₹ Symbol (Bold & Beautiful) -->
+    <path
+        android:pathData="M32 32 h36 M32 44 h36 M38 44 h24 v16 h-24 v-16 M46 60 h16"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="7"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Horizontal line across Rupee -->
+    <path
+        android:pathData="M32 38 h36"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+
+</vector>

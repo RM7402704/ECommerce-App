@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================================================= -->
+    <!-- Primary App Palette -->
+    <!-- ========================================================= -->
+    <color name="colorPrimary">#2196F3</color>          <!-- Blue 500 -->
+    <color name="colorPrimaryDark">#1976D2</color>      <!-- Blue 700 -->
+    <color name="colorAccent">#F44336</color>           <!-- Red 500 -->
+
+    <!-- ========================================================= -->
+    <!-- Neutral Colors -->
+    <!-- ========================================================= -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray_light">#FFF5F5F5</color>
+    <color name="gray_medium">#FF9E9E9E</color>
+    <color name="gray_dark">#FF424242</color>
+
+    <!-- ========================================================= -->
+    <!-- Semantic / State Colors -->
+    <!-- ========================================================= -->
+    <color name="success">#FF4CAF50</color>             <!-- Green 500 -->
+    <color name="warning">#FFFFC107</color>             <!-- Amber 500 -->
+    <color name="error">#FFE53935</color>               <!-- Red 600 -->
+    <color name="info">#FF03A9F4</color>                <!-- Light Blue 500 -->
+
+    <!-- ========================================================= -->
+    <!-- Text Colors -->
+    <!-- ========================================================= -->
+    <color name="text_primary">#FF212121</color>        <!-- Dark Gray -->
+    <color name="text_secondary">#FF757575</color>      <!-- Medium Gray -->
+    <color name="text_disabled">#FFBDBDBD</color>       <!-- Disabled Text -->
+
+    <!-- ========================================================= -->
+    <!-- Background Colors -->
+    <!-- ========================================================= -->
+    <color name="background_light">#FFFFFFFF</color>
+    <color name="background_dark">#FF121212</color>
+
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shimmer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="14dp"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:background="@drawable/shimmer_bg" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="12dp">
+
+            <View
+                android:layout_width="80dp"
+                android:layout_height="16dp"
+                android:background="@drawable/shimmer_bg" />
+
+            <View
+                android:layout_width="50dp"
+                android:layout_height="16dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shimmer_bg" />
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="14dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/shimmer_bg" />
+        </LinearLayout>
+    </LinearLayout>
+
+</com.facebook.shimmer.ShimmerFrameLayout>

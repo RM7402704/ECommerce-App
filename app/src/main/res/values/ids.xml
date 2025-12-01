@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ID for 'View All Trending' button -->
+    <item name="btnViewAllTrending" type="id" />
+
+    <!-- ID for Realme 7 card -->
+    <item name="card_realme_7" type="id" />
+    <item name="recyclerViewProducts" type="id" />
+    <item name="tv_discount" type="id" />
+    <item name="tv_original_price" type="id" />
+</resources>

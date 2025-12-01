@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- List of fonts to be preloaded by the system for faster access -->
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/akaya_telivigala</item>
+        <item>@font/arbutus</item>
+        <item>@font/bakbak_one</item>
+    </array>
+</resources>

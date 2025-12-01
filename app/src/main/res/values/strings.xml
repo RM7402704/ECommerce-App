@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">ECommerceApp</string>
+
+    <!-- Content description for promo image (for accessibility) -->
+    <string name="cd_promo_image">Shop women\'s fashion up to 50% off</string>
+
+
+    <!-- YE LINE ADD KARO -->
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <!-- Tooltip text for promo image -->
+    <string name="tooltip_promo_image">Open promo details</string>
+    <string name="remove_from_wishlist">Remove from wishlist</string>
+    <string name="add_to_wishlist">Add to wishlist</string>
+    <string name="product_image">Product Image</string>
+
+
+</resources>

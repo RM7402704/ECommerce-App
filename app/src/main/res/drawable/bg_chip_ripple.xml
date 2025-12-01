@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ripple for API21+, uses bg_chip as content -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#22000000">
+    <!-- content (visible chip background) -->
+    <item android:drawable="@drawable/bg_chip" />
+</ripple>

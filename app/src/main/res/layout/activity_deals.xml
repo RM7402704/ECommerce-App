@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scroll_deals"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFB"
+    android:fillViewport="true"
+    tools:context=".DealsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tv_deals_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔥 Today's Hot Deals"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1E1E1E"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Subtext -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grab the best offers before they’re gone!"
+            android:textSize="14sp"
+            android:textColor="#6B6B6B"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Deals Grid -->
+        <GridLayout
+            android:id="@+id/grid_deals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:columnOrderPreserved="false"
+            android:alignmentMode="alignMargins"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+
+            <!-- Deal Card 1 -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="6dp"
+                android:elevation="5dp"
+                android:backgroundTint="#FFFFFF"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <ImageView
+                        android:id="@+id/img_deal1"
+                        android:layout_width="match_parent"
+                        android:layout_height="160dp"
+                        android:src="@drawable/img"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Deal Image" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Wireless Earbuds"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#1E1E1E"
+                        android:layout_marginTop="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Now ₹1,999  •  40% OFF"
+                        android:textSize="14sp"
+                        android:textColor="#FF5722"
+                        android:layout_marginTop="2dp" />
+
+                    <Button
+                        android:id="@+id/btn_buy1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Buy Now"
+                        android:layout_marginTop="8dp"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:backgroundTint="#3F51B5" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Deal Card 2 -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:layout_margin="6dp"
+                android:elevation="5dp"
+                android:backgroundTint="#FFFFFF"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <ImageView
+                        android:id="@+id/img_deal2"
+                        android:layout_width="match_parent"
+                        android:layout_height="160dp"
+                        android:src="@drawable/img_1"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Deal Image" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Smart Watch"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#1E1E1E"
+                        android:layout_marginTop="8dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Now ₹2,499  •  50% OFF"
+                        android:textSize="14sp"
+                        android:textColor="#FF5722"
+                        android:layout_marginTop="2dp" />
+
+                    <Button
+                        android:id="@+id/btn_buy2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Buy Now"
+                        android:layout_marginTop="8dp"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:backgroundTint="#3F51B5" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Add more cards as needed -->
+        </GridLayout>
+
+        <!-- View All Deals -->
+        <Button
+            android:id="@+id/btn_view_all_deals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View All Deals"
+            android:layout_marginTop="20dp"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF9800"
+            android:textStyle="bold"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
